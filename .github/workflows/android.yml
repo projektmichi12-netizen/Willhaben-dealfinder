@@ -2,17 +2,13 @@ name: Android CI
 
 on:
   push:
-    branches: [ "main" ]
+    branches: [main]
   pull_request:
-    branches: [ "main" ]
+    branches: [main]
 
 jobs:
   build:
     runs-on: ubuntu-latest
-
-    defaults:
-      run:
-        working-directory: WillhabenDealFinder
 
     steps:
       - name: Checkout repository
@@ -24,10 +20,9 @@ jobs:
           java-version: '17'
           distribution: 'temurin'
           cache: gradle
-          cache-dependency-path: WillhabenDealFinder/**/*.gradle*
 
-      - name: Grant execute permission for WillhabenDealFinder/gradlew
-        run: chmod +x gradlew
+      - name: Grant execute permission for gradlew
+        run: chmod +x WillhabenDealFinder/gradlew
 
       - name: Build Android APK
         run: WillhabenDealFinder/gradlew assembleDebug
