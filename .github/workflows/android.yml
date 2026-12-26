@@ -37,4 +37,3 @@ jobs:
         with:
           name: WillhabenDealFinder-debug-apk
           path: WillhabenDealFinder/app/build/outputs/apk/debug/*.apk
-```
