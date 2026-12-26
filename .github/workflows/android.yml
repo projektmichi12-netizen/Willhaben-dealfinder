@@ -24,7 +24,7 @@ jobs:
           cache-dependency-path: WillhabenDealFinder/**/*.gradle*
 
       - name: Grant execute permission for gradlew
-        run: find . -name "gradlew"
+        run: chmod +x WillhabenDealFinder/gradlew
       - name: Build Android APK
         run: WillhabenDealFinder/gradlew -p WillhabenDealFinder assembleDebug
 
